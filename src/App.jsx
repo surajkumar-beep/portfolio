@@ -92,20 +92,16 @@ const certifications = [
 function App() {
   const [theme, setTheme] = useState("light");
   const [emailStatus, setEmailStatus] = useState("");
-
   const handleContactSubmit = async (event) => {
     event.preventDefault();
     setEmailStatus("Sending message...");
-
     const form = event.target;
-
     const templateParams = {
       from_name: form.elements.namedItem("name").value,
       from_email: form.elements.namedItem("email").value,
       subject: form.elements.namedItem("subject").value,
       message: form.elements.namedItem("message").value
     };
-
     try {
       await emailjs.send(
         "service_an517jd",
@@ -113,7 +109,6 @@ function App() {
         templateParams,
         "CDtD_D6lXSulNh2I3"
       );
-
       setEmailStatus("Your message has been sent successfully.");
       form.reset();
     } catch (error) {
@@ -124,7 +119,7 @@ function App() {
   return (
     <div className={`portfolio ${theme}`}>
       <nav className="navbar">
-        <a href="#home" className="logo">Suraj.</a>
+        <a href="#home" className="logo">SKM</a>
 
         <div className="nav-links">
           <a href="#home">Home</a>
@@ -326,10 +321,6 @@ function App() {
           </div>
         </div>
       </section>
-
-      <footer className="footer">
-        <p>© {new Date().getFullYear()} Suraj Kumar Mahapatro. All rights reserved.</p>
-      </footer>
     </div>
   );
 }
