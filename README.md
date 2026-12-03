@@ -10,7 +10,7 @@ This is my personal portfolio website built using React.js. It contains informat
 
 ## How to Run
 1. Clone the repository:
-git clone https://github.com/surajkumar-beep/portfolio.git
+git clone https://github.com/surajkumar-beep/portfolio.git 
 
 2. Open the project folder:
 cd my-portfolio
