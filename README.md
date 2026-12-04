@@ -26,4 +26,5 @@ npm run dev
 ## Author
 Suraj Kumar Mahapatro
 GitHub: https://github.com/surajkumar-beep/
+<br>
 LinkedIn: https://www.linkedin.com/in/surajkumarmahapatro11/
