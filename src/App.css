@@ -1,17 +1,18 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
 
 .portfolio {
-  --black: #0b0b0c;
-  --ivory: #f6f1ea;
-  --background: var(--black);
-  --surface: color-mix(in srgb, var(--black) 90%, var(--ivory));
-  --text: var(--ivory);
-  --muted: color-mix(in srgb, var(--ivory) 70%, var(--black));
-  --accent: var(--ivory);
-  --accent-soft: color-mix(in srgb, var(--accent) 10%, transparent);
-  --border: color-mix(in srgb, var(--accent) 18%, transparent);
-  --button-text: var(--black);
-  --shadow: rgba(0, 0, 0, 0.6);
+  --cherry: #943131;
+  --almond: #d9bda6;
+  --seafoam: #bad2da;
+  --background: color-mix(in srgb, var(--cherry) 82%, #000);
+  --surface: var(--cherry);
+  --text: color-mix(in srgb, var(--almond) 55%, #fff);
+  --muted: var(--almond);
+  --accent: var(--seafoam);
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, transparent);
+  --border: color-mix(in srgb, var(--accent) 24%, transparent);
+  --button-text: color-mix(in srgb, var(--cherry) 55%, #000);
+  --shadow: rgba(40, 8, 8, 0.45);
   --font-display: "Playfair Display", serif;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   position: relative;
@@ -25,13 +26,13 @@
 }
 
 .portfolio.light {
-  --background: var(--ivory);
-  --surface: color-mix(in srgb, var(--ivory) 55%, #fff);
-  --text: var(--black);
-  --muted: color-mix(in srgb, var(--black) 72%, var(--ivory));
-  --accent: var(--black);
-  --button-text: var(--ivory);
-  --shadow: rgba(11, 11, 12, 0.18);
+  --background: var(--almond);
+  --surface: var(--seafoam);
+  --text: color-mix(in srgb, var(--cherry) 55%, #000);
+  --muted: color-mix(in srgb, var(--cherry) 70%, #000);
+  --accent: var(--cherry);
+  --button-text: color-mix(in srgb, var(--almond) 55%, #fff);
+  --shadow: rgba(94, 31, 31, 0.25);
 }
 
 .portfolio h1,
